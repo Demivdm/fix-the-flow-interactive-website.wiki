@@ -1,6 +1,6 @@
 # Ontwerpen
 
-Voordat ik ben begonnen met schetsen heb ik eerst een paar voorbeelden bekeken om inspiratie op te doen. Vervolgens heb ik wat verschillende versies uitgeschetst en een definitieve wireflow gemaakt. Deze schetsen en wireflow zijn te zien bij de deeltaak LINK NAAR WIREFLOW.
+Voordat ik ben begonnen met schetsen heb ik eerst een paar voorbeelden bekeken om inspiratie op te doen. Vervolgens heb ik wat verschillende versies uitgeschetst en een definitieve wireflow gemaakt. Mijn wireflow is te zien bij de deeltaak [fix-the-flow-wireflow](https://github.com/Demivdm/fix-the-flow-wireflow). De overige schetsen zijn [hier](https://github.com/Demivdm/fix-the-flow-wireflow) te bekijken.
 
 Hieronder is de inspiratie voor het ontwerpen van het aanmeld en inlogform te zien.
 
